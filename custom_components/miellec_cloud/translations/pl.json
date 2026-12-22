@@ -1,0 +1,97 @@
+{
+  "config": {
+    "step": {
+      "user": {
+        "title": "Miellec Cloud",
+        "description": "Podaj dane logowania do konta Miellec Cloud.",
+        "data": {
+          "email": "Email",
+          "password": "Hasło",
+          "scan_interval": "Interwał odświeżania (sekundy)"
+        }
+      },
+      "reauth_confirm": {
+        "title": "Ponowne logowanie Miellec Cloud",
+        "description": "Podaj aktualne hasło dla konta {email}.",
+        "data": {
+          "password": "Hasło"
+        }
+      }
+    },
+    "error": {
+      "cannot_connect": "Nie udało się połączyć z Miellec Cloud.",
+      "invalid_auth": "Nieprawidłowy email lub hasło.",
+      "unknown": "Wystąpił nieoczekiwany błąd."
+    },
+    "abort": {
+      "already_configured": "To konto Miellec Cloud jest już skonfigurowane.",
+      "reauth_successful": "Ponowne uwierzytelnienie zakończyło się sukcesem."
+    }
+  },
+  "options": {
+    "step": {
+      "init": {
+        "title": "Opcje Miellec Cloud",
+        "data": {
+          "scan_interval": "Interwał odświeżania (sekundy)"
+        }
+      }
+    }
+  },
+  "entity": {
+    "sensor": {
+      "pv_power": { "name": "Moc PV" },
+      "pv1_power": { "name": "Moc PV1" },
+      "pv2_power": { "name": "Moc PV2" },
+      "pv3_power": { "name": "Moc PV3" },
+      "pv4_power": { "name": "Moc PV4" },
+      "pv1_voltage": { "name": "Napięcie PV1" },
+      "pv2_voltage": { "name": "Napięcie PV2" },
+      "pv_total_energy": { "name": "Energia PV całkowita" },
+      "pv1_total_energy": { "name": "Energia PV1 całkowita" },
+      "pv2_total_energy": { "name": "Energia PV2 całkowita" },
+      "daily_pv_energy": { "name": "Energia PV dzienna" },
+      "grid_power": { "name": "Moc z sieci" },
+      "grid_power_a": { "name": "Moc sieci faza A" },
+      "grid_power_b": { "name": "Moc sieci faza B" },
+      "grid_power_c": { "name": "Moc sieci faza C" },
+      "grid_voltage_a": { "name": "Napięcie sieci faza A" },
+      "grid_voltage_b": { "name": "Napięcie sieci faza B" },
+      "grid_voltage_c": { "name": "Napięcie sieci faza C" },
+      "grid_frequency": { "name": "Częstotliwość sieci" },
+      "grid_total_buy": { "name": "Pobór z sieci całkowity" },
+      "grid_total_sell": { "name": "Oddanie do sieci całkowite" },
+      "daily_grid_buy": { "name": "Pobór z sieci dzienny" },
+      "daily_grid_sell": { "name": "Oddanie do sieci dzienne" },
+      "battery_soc": { "name": "Poziom naładowania baterii" },
+      "battery_power": { "name": "Moc baterii" },
+      "battery_current": { "name": "Prąd baterii" },
+      "battery_voltage": { "name": "Napięcie baterii" },
+      "battery_health": { "name": "Kondycja baterii" },
+      "battery_temp_high": { "name": "Temperatura baterii maks." },
+      "battery_temp_low": { "name": "Temperatura baterii min." },
+      "battery_cell_max_voltage": { "name": "Maks. napięcie ogniwa" },
+      "battery_cell_min_voltage": { "name": "Min. napięcie ogniwa" },
+      "battery_total_charge": { "name": "Ładowanie baterii całkowite" },
+      "battery_total_discharge": { "name": "Rozładowanie baterii całkowite" },
+      "daily_battery_charge": { "name": "Ładowanie baterii dzienne" },
+      "daily_battery_discharge": { "name": "Rozładowanie baterii dzienne" },
+      "load_power": { "name": "Moc obciążenia" },
+      "inverter_power": { "name": "Moc falownika" },
+      "daily_load_energy": { "name": "Zużycie dzienne" },
+      "system_work_status": { "name": "Status pracy systemu" },
+      "radiator_temperature": { "name": "Temperatura radiatora" },
+      "battery_radiator_temperature": { "name": "Temperatura radiatora baterii" },
+      "ambient_temperature": { "name": "Temperatura otoczenia" },
+      "flow_pv_to_load": { "name": "Przepływ PV → dom" },
+      "flow_pv_to_battery": { "name": "Przepływ PV → bateria" },
+      "flow_pv_to_grid": { "name": "Przepływ PV → sieć" },
+      "flow_battery_to_load": { "name": "Przepływ bateria → dom" },
+      "flow_grid_to_load": { "name": "Przepływ sieć → dom" },
+      "wifi_rssi": { "name": "Sygnał Wi-Fi" },
+      "uptime": { "name": "Czas pracy" },
+      "last_seen_seconds_ago": { "name": "Wiek ostatniego odczytu" },
+      "ems_active_choice": { "name": "Tryb EMS" }
+    }
+  }
+}

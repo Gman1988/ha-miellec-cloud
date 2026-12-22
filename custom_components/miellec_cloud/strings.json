@@ -1,0 +1,97 @@
+{
+  "config": {
+    "step": {
+      "user": {
+        "title": "Miellec Cloud",
+        "description": "Enter your Miellec Cloud account credentials.",
+        "data": {
+          "email": "Email",
+          "password": "Password",
+          "scan_interval": "Polling interval (seconds)"
+        }
+      },
+      "reauth_confirm": {
+        "title": "Re-authenticate Miellec Cloud",
+        "description": "Please enter the updated password for {email}.",
+        "data": {
+          "password": "Password"
+        }
+      }
+    },
+    "error": {
+      "cannot_connect": "Failed to connect to Miellec Cloud.",
+      "invalid_auth": "Invalid email or password.",
+      "unknown": "Unexpected error occurred."
+    },
+    "abort": {
+      "already_configured": "This Miellec Cloud account is already configured.",
+      "reauth_successful": "Re-authentication was successful."
+    }
+  },
+  "options": {
+    "step": {
+      "init": {
+        "title": "Miellec Cloud options",
+        "data": {
+          "scan_interval": "Polling interval (seconds)"
+        }
+      }
+    }
+  },
+  "entity": {
+    "sensor": {
+      "pv_power": { "name": "PV power" },
+      "pv1_power": { "name": "PV1 power" },
+      "pv2_power": { "name": "PV2 power" },
+      "pv3_power": { "name": "PV3 power" },
+      "pv4_power": { "name": "PV4 power" },
+      "pv1_voltage": { "name": "PV1 voltage" },
+      "pv2_voltage": { "name": "PV2 voltage" },
+      "pv_total_energy": { "name": "PV total energy" },
+      "pv1_total_energy": { "name": "PV1 total energy" },
+      "pv2_total_energy": { "name": "PV2 total energy" },
+      "daily_pv_energy": { "name": "Daily PV energy" },
+      "grid_power": { "name": "Grid power" },
+      "grid_power_a": { "name": "Grid power phase A" },
+      "grid_power_b": { "name": "Grid power phase B" },
+      "grid_power_c": { "name": "Grid power phase C" },
+      "grid_voltage_a": { "name": "Grid voltage phase A" },
+      "grid_voltage_b": { "name": "Grid voltage phase B" },
+      "grid_voltage_c": { "name": "Grid voltage phase C" },
+      "grid_frequency": { "name": "Grid frequency" },
+      "grid_total_buy": { "name": "Grid total import" },
+      "grid_total_sell": { "name": "Grid total export" },
+      "daily_grid_buy": { "name": "Daily grid import" },
+      "daily_grid_sell": { "name": "Daily grid export" },
+      "battery_soc": { "name": "Battery SoC" },
+      "battery_power": { "name": "Battery power" },
+      "battery_current": { "name": "Battery current" },
+      "battery_voltage": { "name": "Battery voltage" },
+      "battery_health": { "name": "Battery health" },
+      "battery_temp_high": { "name": "Battery temperature max" },
+      "battery_temp_low": { "name": "Battery temperature min" },
+      "battery_cell_max_voltage": { "name": "Battery max cell voltage" },
+      "battery_cell_min_voltage": { "name": "Battery min cell voltage" },
+      "battery_total_charge": { "name": "Battery total charge" },
+      "battery_total_discharge": { "name": "Battery total discharge" },
+      "daily_battery_charge": { "name": "Daily battery charge" },
+      "daily_battery_discharge": { "name": "Daily battery discharge" },
+      "load_power": { "name": "Load power" },
+      "inverter_power": { "name": "Inverter power" },
+      "daily_load_energy": { "name": "Daily load energy" },
+      "system_work_status": { "name": "System work status" },
+      "radiator_temperature": { "name": "Radiator temperature" },
+      "battery_radiator_temperature": { "name": "Battery radiator temperature" },
+      "ambient_temperature": { "name": "Ambient temperature" },
+      "flow_pv_to_load": { "name": "Flow PV to load" },
+      "flow_pv_to_battery": { "name": "Flow PV to battery" },
+      "flow_pv_to_grid": { "name": "Flow PV to grid" },
+      "flow_battery_to_load": { "name": "Flow battery to load" },
+      "flow_grid_to_load": { "name": "Flow grid to load" },
+      "wifi_rssi": { "name": "Wi-Fi signal" },
+      "uptime": { "name": "Uptime" },
+      "last_seen_seconds_ago": { "name": "Last seen age" },
+      "ems_active_choice": { "name": "EMS mode" }
+    }
+  }
+}

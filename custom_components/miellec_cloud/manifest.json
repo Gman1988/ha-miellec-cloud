@@ -1,0 +1,12 @@
+{
+  "domain": "miellec_cloud",
+  "name": "Miellec Cloud",
+  "codeowners": ["@Gman1988"],
+  "config_flow": true,
+  "documentation": "https://github.com/Gman1988/ha-miellec-cloud",
+  "integration_type": "hub",
+  "iot_class": "cloud_polling",
+  "issue_tracker": "https://github.com/Gman1988/ha-miellec-cloud/issues",
+  "requirements": [],
+  "version": "1.0.0"
+}
