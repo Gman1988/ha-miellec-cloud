@@ -1,6 +1,6 @@
 [project]
 name = "ha-miellec-cloud"
-version = "1.0.0"
+version = "1.0.2"
 description = "Home Assistant custom integration for Miellec Cloud EMS / PV inverters"
 requires-python = ">=3.11"
 dependencies = ["aiohttp>=3.9"]
