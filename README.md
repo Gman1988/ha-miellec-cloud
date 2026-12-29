@@ -1,6 +1,6 @@
 # Miellec Cloud for Home Assistant
 
-[![HACS Custom](https://img.shields.io/badge/HACS-Custom-41BDF5.svg)](https://hacs.xyz/)
+[![HACS Default](https://img.shields.io/badge/HACS-Default-41BDF5.svg)](https://hacs.xyz/)
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
 
 Unofficial Home Assistant custom integration for **Miellec Cloud** (Miellec EMS C1 / C1 Mini loggers paired with supported hybrid inverters such as Hoymiles, Deye, GoodWe, Sofar, and Solis).
@@ -40,11 +40,18 @@ Unofficial Home Assistant custom integration for **Miellec Cloud** (Miellec EMS 
 
 ## Installation via HACS / Instalacja przez HACS
 
+1. Open **HACS** and search for **Miellec Cloud**.
+2. Click **Download** and restart Home Assistant.
+3. Go to **Settings** → **Devices & services** → **Add integration** → **Miellec Cloud**.
+4. Enter your Miellec Cloud email, password, and polling interval (default `60s`).
+
+### Custom repository (fallback)
+
+If **Miellec Cloud** does not appear in HACS search yet:
+
 1. Open **HACS** → **Integrations** → menu (`⋮`) → **Custom repositories**.
 2. Add `https://github.com/Gman1988/ha-miellec-cloud` with category **Integration**.
 3. Download **Miellec Cloud** and restart Home Assistant.
-4. Go to **Settings** → **Devices & services** → **Add integration** → **Miellec Cloud**.
-5. Enter your Miellec Cloud email, password, and polling interval (default `60s`).
 
 ### Manual installation
 
